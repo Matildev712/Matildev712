@@ -2,7 +2,7 @@
 
 I'm in my final year of the BSc in Data Science at ISCTE (Lisbon). Most of my projects are about statistical modelling and machine learning, and I'd like to keep going in that direction with an MSc in AI/ML.
 
-[LinkedIn](https://www.linkedin.com/in/matilde-valadas-337700342) · matilde.valadas123@gmail.com
+[LinkedIn](https://www.linkedin.com/in/matilde-valadas-337700342) 
 
 ## Projects
 
